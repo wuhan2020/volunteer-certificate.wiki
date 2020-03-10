@@ -10,4 +10,4 @@ The error message of `~/logs/volunteer-certificates` goes like
 ```
 20-03-10 00:22:37 +0800] [22591] [INFO] [Errno 2] No such file or directory: 'pic.jpg'
 ```
-which has 10 records from 00:21 to 00:22.
+which has 28 records from 00:18 to 00:22.
