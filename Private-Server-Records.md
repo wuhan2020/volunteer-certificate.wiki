@@ -1,0 +1,13 @@
+This page records the incorrect operation made by server administrators which cause downtime of `volunteer-certificate`
+server.
+
+## Incident 1
+
+## Incident 2
+When transferring from [Xin Wang](https://github.com/lovepoem)'s private machine to the cloud server of jdcloud, [Feng Zhao](https://github.com/lovepoem) did it within 10 minutes, with the help of [Frank](https://github.com/frank-zsy) to do some domain name resolution. The transferring is done at about 0:10 2020/3/10. However, due to a mistake of Feng Zhao. The template image `pic.jpg` is not uploaded to the new cloud server. The remedy is done at 1:36 by Feng Zhao.
+
+The error message of `~/logs/volunteer-certificates` goes like
+```
+20-03-10 00:22:37 +0800] [22591] [INFO] [Errno 2] No such file or directory: 'pic.jpg'
+```
+which has 10 records from 00:21 to 00:22.
