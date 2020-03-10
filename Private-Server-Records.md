@@ -5,7 +5,7 @@ server.
 When Xin Wang updates the backend code on the server at 16:37 March 6. He did not know the latest code needs `images` folder. This issue is resolved at 22:37 March 7 by Feng Zhao. Many volunteers won't receive their certificates due to the server error if they trigger the API endpoint within this time.
 
 ## Incident 2
-When transferring from [Xin Wang](https://github.com/lovepoem)'s private machine to the cloud server of jdcloud, [Feng Zhao](https://github.com/lovepoem) did it within 10 minutes, with the help of [Frank](https://github.com/frank-zsy) to do some domain name resolution. The transferring is done at about 0:10 2020/3/10. However, due to a mistake of Feng Zhao. The template image `pic.jpg` is not uploaded to the new cloud server. The remedy is done at 1:36 by Feng Zhao.
+When transferring from [Xin Wang](https://github.com/lovepoem)'s private machine to the cloud server of jdcloud, [Feng Zhao](https://github.com/lovepoem) did it within 10 minutes, with the help of [Frank](https://github.com/frank-zsy) to do some domain name resolution. The transferring is done at about 0:10 2020/3/10. However, due to a mistake of Feng Zhao. The template image `pic.jpg` is not uploaded to the new cloud server. The remedy is done at 1:36 2020/3/10 by Feng Zhao.
 
 The error message of `~/logs/volunteer-certificates` goes like
 ```
