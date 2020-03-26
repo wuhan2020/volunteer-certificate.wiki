@@ -1,1 +1,0 @@
-When you update the data.json file, data.json becomes binary garbled. This does not happen when the Windows system generates json file checks. It should be related to encoding= "utf-8" in the program. At around 14:00 on March 25, about a dozen users' status were rolled back to zero and re-sent.
