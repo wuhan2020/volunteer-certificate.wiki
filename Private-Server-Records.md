@@ -12,3 +12,7 @@ The error message of `~/logs/volunteer-certificates` goes like
 20-03-10 00:22:37 +0800] [22591] [INFO] [Errno 2] No such file or directory: 'pic.jpg'
 ```
 which has 28 records from 00:18 to 00:22.
+
+##Incident 3
+When you update the data.json file, data.json becomes binary garbled. This does not happen when the Windows system generates json file checks. It should be related to encoding= "utf-8" in the program. At around 14:00 on March 25, about 50 users' status were rolled back to zero and re-sent.The method to check the newly generated data.json is to use vscode, and then write a program to print the difference between the two data.json。
+20-03-25 14:22:00 data.json file error.
